@@ -1,0 +1,29 @@
+Starting inference execution at Sun Dec 20 13:52:32 UTC 2026
+=== Starting Inference Pipeline ===
+Current datetime: 122013
+Previous datetime: 122012
+Inference datetime: 20261220_130000
+[CURRENT] Fetching data for: 122013
+🚀 Starting data collection for: 2026-12-20 13:00 UTC
+✅ XRS updated: 2026122013 → 9.626040764487698e-08
+✅ XRS updated: 2026122012 → 1.0417272733320715e-07
+✅ All files already exist for 2026-12-20 13:00
+[CURRENT] Data fetch successful for 122013
+[PREVIOUS] Fetching data for: 122012
+🚀 Starting data collection for: 2026-12-20 12:00 UTC
+✅ XRS updated: 2026122012 → 1.0417272733320715e-07
+✅ XRS updated: 2026122011 → 9.461879102445891e-08
+✅ All files already exist for 2026-12-20 12:00
+[PREVIOUS] Data fetch successful for 122012
+[FEATURES] Extracting features for: 20261220_130000
+Skip existing: /home/runner/work/DeepSWM/DeepSWM/ml/datasets/all_features/20261220_130000.h5
+[FEATURES] Feature extraction successful
+[INFERENCE] Running inference for: 20261220_130000
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torch/amp/autocast_mode.py:250: UserWarning: User provided device_type of 'cuda', but CUDA is not available. Disabling
+  warnings.warn(
+Updated predictions: added 1 new, total 10809 timestamps in /home/runner/work/DeepSWM/DeepSWM/data/pred_24.json
+[INFERENCE] Inference successful
+=== Execution Summary ===
+Total errors encountered: 0
+Execution completed at: Sun Dec 20 13:52:40 UTC 2026
+✅ Workflow completed successfully with no errors
